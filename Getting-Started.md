@@ -1,7 +1,7 @@
 ## Getting started
 
 ### Using pre-compiled cyberscript
-if you are running a fresh download of `cyberscript.exe` then you will first need to install it into your script development directory. To do so, just type the command `cyberscript install` after navigating in command prompt you your cyberscript project folder.
+if you are running a fresh download of `cyberscript.exe` then you will first need to install it into your script development directory. To do so, just type the command `cyberscript install` after navigating in command prompt to your cyberscript project folder.
 There you can create your project script. We have an example script that will allow you to download the latest update of cyberscript on runtime, use it if you want.
 ```batch
 @echo off
